@@ -1,9 +1,7 @@
 El microservicio de Usuario es el responsable de gestionar todas las peticiones de conexión con la aplicación para la autenticación de datos personales de los usuarios de la aplicación. En concreto, se tramitarán las conexiones de los usuarios para mantener un histórico de sus datos, canciones y reportes.
 
 
-# User
-
-    Attributes
+# Entidad Usuario
 
     user_id
     name
