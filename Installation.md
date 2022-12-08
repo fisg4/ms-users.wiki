@@ -1,4 +1,4 @@
-# Local
+# Localhost
 Clone the repo (https://github.com/fisg4/ms-users) and enter the root folder:
 
 ``` 
