@@ -40,8 +40,8 @@ User connects directly to the messaging, songs and support APIs. The occasion in
 
 A Report is accepted by a technician as offensive, the message is deleted and User is updated by increasing the number of deleted messages:
         
-        (Messages) DELETE messages
-        (Users) PATCH users
+    (Messages) DELETE messages
+    (Users) PATCH users
 
 # Integration with external APIs
 
