@@ -11,7 +11,7 @@ Once inside, run the dependency installer:
 $ npm install
 ``` 
 
-You will need MongoDB installed in your computer [(install MongoDB)](https://www.mongodb.com/), create a new database named "test" and run the following:
+You will need MongoDB installed in your computer ([install MongoDB](https://www.mongodb.com/)), create a new database named "test" and run the following:
 ``` 
 $ npm start
 ``` 
