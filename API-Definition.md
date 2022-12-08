@@ -33,6 +33,6 @@ User connects directly to the messaging, songs and support APIs. The occasion in
         (Messages) DELETE messages
         (Users) PATCH users
 
-# Integration with external API
+# Integration with external APIs
 
 User is associated with a login API, Google OAuth. This is used to authenticate users more quickly, without the need to go through a form itself and reuse the users' Google accounts.
