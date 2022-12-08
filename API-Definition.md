@@ -1,20 +1,30 @@
-The User microservice is responsible for managing all connection requests to the application for the authentication of personal data of the application users. Specifically, it will process user connections to maintain a history of their data, songs and reports.
+The User MS is responsible for managing all connection requests to the application for the authentication of personal data of the application users. Specifically, it will process user connections to maintain a history of their data, songs and reports.
 
 
 # Entities 
 ## User
+User MS defines an "User" entity with the following attributes:
 
-    user_id
-    name
-    surname
-    mail
+    (int) user_id
+    (str) username
+    (str) mail
+    (str) password
 
 # CRUD
+## CREATE
+- Create user
 
-    (CREATE) Create user
-    (READ) List users (only for admin)
-    (UPDATE) Edit user
-    (DELETE) Delete user
+## READ
+- List user info (own user)
+- List any users info (only for admin)
+
+## UPDATE
+- Update user info (own user)
+- Update any users info (only for admin)
+
+## DELETE
+- Delete user (own user)
+- Delete any user (only for admin)
 
 # Endpoints
 
