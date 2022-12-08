@@ -7,7 +7,6 @@ The User microservice is responsible for managing all connection requests to the
     user_id
     name
     surname
-    phone
     mail
 
 # CRUD
@@ -22,7 +21,7 @@ The User microservice is responsible for managing all connection requests to the
     GET /users
     GET /users/:id
     POST /users
-    PATCH /users/:id
+    PUT /users/:id
     DELETE /users/:id
 
 # Integration with internal APIs
