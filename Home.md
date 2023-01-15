@@ -6,7 +6,7 @@ API definition
 * [CRUD](https://github.com/fisg4/ms-users/wiki/API-Definition#crud)
 
 Endpoints
-* La definición de todos los endpoints está disponible desde /api-docs, accesible en la nube: [Swagger UI](https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/)
+* The endpoint documentation is accesible through: [Swagger UI](https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/)
 
 Integration 
 * [Internal](https://github.com/fisg4/ms-users/wiki/API-Definition#integration-with-internal-apis)
