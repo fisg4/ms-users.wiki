@@ -16,4 +16,4 @@ Installation
 * [Cloud](https://github.com/fisg4/ms-users/wiki/Installation#cloud)
 
 FIS Evaluation Document
-* [FIS](https://github.com/fisg4/ms-users/wiki/FIS-Evaluation-Document)
+* [Evaluation](https://github.com/fisg4/ms-users/wiki/FIS-Evaluation-Document)
