@@ -9,6 +9,8 @@ User MS defines an "User" entity with the following attributes:
     (str) username
     (str) mail
     (str) password
+    (str) password
+
 
 # CRUD
 ## CREATE
