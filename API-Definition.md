@@ -32,11 +32,11 @@ User MS defines an "User" entity with the following attributes:
 
 User connects directly to the messaging, songs and support APIs. The occasion in which the integration is executed is as follows:
 
-1. A Report is accepted by a technician as offensive, the message is deleted and User is updated by increasing the number of deleted messages:
+1. A Song is liked by an User
         
-    (Messages) DELETE messages
+    (Songs) CREATE like
 
-    (Users) PATCH users
+    (Users) PATCH users (with like info)
 
 # Integration with external APIs
 
