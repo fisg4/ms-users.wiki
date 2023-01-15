@@ -15,13 +15,5 @@ Installation
 * [Localhost](https://github.com/fisg4/ms-users/wiki/Installation#localhost)
 * [Cloud](https://github.com/fisg4/ms-users/wiki/Installation#cloud)
 
-## FIS Evaluation
-
-### Project finish level
-### Application description
-### Microservice descomposition
-### Customer agreement
-### Capacity analysis
-### REST description
-### Requirements description
-### Effort analysis
+FIS Evaluation
+* All info required for the FIS project is available here: [FIS Document](https://github.com/fisg4/ms-users/wiki/FIS-Evaluation-Document)
