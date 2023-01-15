@@ -1,5 +1,4 @@
 ## Documentation
-All relevant API usage documentation is defined in the Wiki section within the repository. Can be accesed through [here](https://github.com/fisg4/ms-users/wiki). Expect information about:
 
 API definition
 * [Entities](https://github.com/fisg4/ms-users/wiki/API-Definition#entities)
@@ -15,3 +14,6 @@ Integration
 Installation
 * [Localhost](https://github.com/fisg4/ms-users/wiki/Installation#localhost)
 * [Cloud](https://github.com/fisg4/ms-users/wiki/Installation#cloud)
+
+FIS Evaluation Document
+* [FIS](https://github.com/fisg4/ms-users/wiki/Installation#localhost)
