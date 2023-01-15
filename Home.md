@@ -16,4 +16,4 @@ Installation
 * [Cloud](https://github.com/fisg4/ms-users/wiki/Installation#cloud)
 
 FIS Evaluation
-* All info required for the FIS project is available here: [FIS Document](https://github.com/fisg4/ms-users/wiki/FIS-Evaluation-Document)
+* All info required for the FIS project is available here: [FIS Document](https://github.com/fisg4/ms-users/wiki/FIS-Document)
