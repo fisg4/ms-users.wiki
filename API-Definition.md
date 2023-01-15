@@ -40,4 +40,4 @@ User connects directly to the messaging, songs and support APIs. The occasion in
 
 # Integration with external APIs
 
-User is associated with a login API, Google OAuth. This is used to authenticate users more quickly, without the need to go through a form itself and reuse the users' Google accounts.
+User is associated with a Bad Word Checker API, [Purgo Malum](https://rapidapi.com/community/api/purgomalum-1/). This is used to check if users have introduced bad words in the create and update form. In this way, we let all this validation to an external agent, that will be updated with any new bad word without us needing to update anything.
