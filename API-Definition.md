@@ -18,23 +18,15 @@ User MS defines an "User" entity with the following attributes:
 
 ## READ
 - List user info (own user)
-- List any users info (only for admin)
 
 ## UPDATE
 - Update user info (own user)
-- Update any users info (only for admin)
 
 ## DELETE
 - Delete user (own user)
-- Delete any user (only for admin)
 
 # Endpoints
-
-    GET /users
-    GET /users/:id
-    POST /users
-    PUT /users/:id
-    DELETE /users/:id
+ The endpoint documentation is accesible through: [Swagger UI](https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/)
 
 # Integration with internal APIs
 
