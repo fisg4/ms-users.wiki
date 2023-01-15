@@ -6,10 +6,7 @@ API definition
 * [CRUD](https://github.com/fisg4/ms-users/wiki/API-Definition#crud)
 
 Endpoints
-1. GET
-2. CREATE
-4. PUT
-5. DELETE
+La definición de todos los endpoints está disponible desde /api-docs, accesible en la nube: [Swagger UI](https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/)
 
 Integration 
 * [Internal](https://github.com/fisg4/ms-users/wiki/API-Definition#integration-with-internal-apis)
