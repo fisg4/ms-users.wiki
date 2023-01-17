@@ -130,7 +130,4 @@ Se han implementado las siguientes características:
 
   -  IImplementación de un mecanismo de autenticación homogéneo para todos los microservicios (¡somos nosotros!)
 
-
-## Análisis de esfuerzo.
-
 ## Effort analysis
