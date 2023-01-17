@@ -131,3 +131,5 @@ Se han implementado las siguientes características:
   -  IImplementación de un mecanismo de autenticación homogéneo para todos los microservicios (¡somos nosotros!)
 
 ## Effort analysis
+
+El análisis en horas de cada miembro se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
