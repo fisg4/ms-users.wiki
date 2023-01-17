@@ -40,4 +40,97 @@ Como aspectos relevantes de la aplicación en general se tiene el despliegue en 
 
 ## Requirements description
 
+### Nivel hasta 5 puntos
+
+✔️ - Microservicio básico completamente implementado.
+
+  - El backend debe ser un API REST tal como se ha visto en clase implementando al menos los métodos GET, POST, PUT y DELETE y devolviendo un conjunto de códigos de estado adecuado. → Dicho backend se puede encontrar en el código fuente de este repositorio.
+
+  - La API debe tener un mecanismo de autenticación. → Se utilizó JWT para realizar la autenticación en la API Gateway.
+
+  - Debe tener un frontend que permita hacer todas las operaciones de la API (este frontend puede ser individual o estar integrado con el resto de frontends). → Se utilizó un <a href="https://github.com/fisg4/client">Frontend común</a>.
+
+  - Debe estar desplegado y accesible en la nube. → Accesible desde [aquí](https://users-fastmusik-marmolpen3.cloud.okteto.net/)
+
+  - La API que gestione el recurso también debe ser accesible en una dirección bien versionada. → La ruta de la API está bien versionada: se especifica tras el hostname (y puerto en caso de ser en local), el texto _api/v1_, indicando que es la primera versión de la API. <br> Esta versión es seguida del resto del endpoint que dependerá de la operación que queramos hacer sobre un recurso concreto; i.e. si queremos hacer una llamada que realice una operación sobre users, llamaremos a _api/v1/users_ seguido del endpoint necesario para realizar la acción.
+
+  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. → Nuevamente, referencia a <a href="https://users-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
+
+  - Debe tener persistencia utilizando MongoDB u otra base de datos no SQL. → Se utilizó MongoDB para la persistencia de datos.
+
+  - Deben validarse los datos antes de almacenarlos en la base de datos (por ejemplo, haciendo uso de mongoose). → Se ha utilizado _mongoose_ para la validación de los datos antes de almacenarlos. Esto, se puede ver en el modelo de la entidad User.
+
+  - Se debe utilizar gestión del código fuente y mecanismos de integración continua: o El código debe estar subido a un repositorio de Github siguiendo Github flow o El código debe compilarse y probarse automáticamente usando GitHub Actions u otro sistema de integración continua en cada commit.
+
+  - Debe haber definida una imagen Docker del proyecto.
+
+  - Debe haber pruebas de componente implementadas en Javascript para el código del backend utilizando Jest y pruebas de integración con la base de datos. → Dichas pruebas se encuentran <a href="https://github.com/fisg4/ms-messages/tree/main/tests">aquí</a>.
+
+✔️ - Diseño de un customer agreement para la aplicación en su conjunto con dos planes de precios que considere características funcionales y extrafuncionales. Este diseño debe contemplar el uso de SendGrid o algún otro servicio externo con un plan de precios múltiple.
+
+✔️ - Este documento que se está leyendo actualmente.
+
+✔️ - Vídeo demonstración de la aplicación en funcionamiento.
+
+✔️ - Presentación de la aplicación.
+
+### Nivel hasta 7 puntos
+
+✔️  - Todos los requisitos del nivel hasta 5 puntos
+
+✔️  - Aplicación basada en microservicios básica implementada, i.e. la interacción completa entre todos los microservicios → Esto se ha logrado con llamadas a los distintos endpoints, siguiendo el esquema de la aplicación. Asimismo, a través de la API Gtateway
+
+✔️  - Análisis de límites de capacidad del customer agreement asumiendo que esto no tiene implicaciones en el precio.
+
+✔️ - Al menos 3 de las características del microservicio avanzado implementados.
+
+Se han implementado las siguientes características:
+
+  -  Implementar un frontend con rutas y navegación, utilizando _react-router-dom_
+
+  -  Implementar pruebas en la interfaz de usuario.
+
+  -  Implementar cachés para optimizar el acceso a datos de otros recursos.
+
+  -  Consumir alguna API externa. Se utilizó Purgo Malum API para la comprobación de texto ofensivo.
+
+  -  Implementar un mecanismo de autenticación basado en JWT.
+
+### Nivel hasta 9 puntos
+
+✔️ - Todos los requisitos del nivel hasta 7 puntos
+
+✔️ - Un mínimo de 20 pruebas incluyendo casos positivos y negativos. → El con junto de pruebas se puede encontrar <a href="https://github.com/fisg4/ms-users/tree/master/tests">aquí</a>.
+
+✔️ - Justificación del coste de cada plan del customer agreement.
+
+✔️ - Tener el API REST documentado con <a href="https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/#/">Swagger</a>.
+
+✔️ - Al menos 5 de las características del microservicio avanzado implementados.
+
+Se han implementado las siguientes características:
+
+  -  Implementar un frontend con rutas y navegación, utilizando _react-router-dom_
+
+  -  Implementar pruebas en la interfaz de usuario.
+
+  -  Implementar cachés para optimizar el acceso a datos de otros recursos.
+
+  -  Consumir alguna API externa. Se utilizó Purgo Malum API para la comprobación de texto ofensivo.
+
+  -  Implementar un mecanismo de autenticación basado en JWT.
+
+✔️ - Al menos 3 de las características de la aplicación basada en microservicios avanzada implementados, que son:
+
+Se han implementado las siguientes características:
+
+  -  Frontend común en el [cliente](https://github.com/fisg4/client)
+
+  -  Hacer uso de un [API Gateway](https://github.com/fisg4/api-gateway)
+
+  -  IImplementación de un mecanismo de autenticación homogéneo para todos los microservicios (¡somos nosotros!)
+
+
+## Análisis de esfuerzo.
+
 ## Effort analysis
