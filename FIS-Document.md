@@ -34,11 +34,11 @@ Como aspectos relevantes de la aplicación en general se tiene el despliegue en 
 
 ## Customer agreement
 
-El CA se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
+El CA se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/fis-docs)
 
 ## Capacity analysis
 
-El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
+El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/fis-docs)
 
 ## REST description
 
@@ -136,4 +136,4 @@ Se han implementado las siguientes características:
 
 ## Effort analysis
 
-El análisis en horas de cada miembro se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
+El análisis en horas de cada miembro se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/fis-docs)
