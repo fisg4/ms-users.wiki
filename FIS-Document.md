@@ -42,6 +42,22 @@ El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4
 
 ## REST description
 
+Toda la información relevante de las operaciones REST de la API está disponible [aquí](https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs)
+
+Los endpoints definidos son los siguientes:
+
+| Operación          	| Permiso 	| Endpoint       	|
+|--------------------	|---------	|----------------	|
+| GET ALL            	| ---     	| /users         	|
+| GET BY USER ID     	| ---     	| /users/:userId 	|
+| POST NEW USER      	| ---     	| /users         	|
+| PUT USER BY ID     	| ---     	| /users/:userId 	|
+| DELETE USER BY ID  	| ---     	| /users/:userId 	|
+| POST USER LOGIN    	| ---     	| /users/login   	|
+| GET ALL USER LIKES 	| ---     	| /likes/all     	|
+| POST LIKE          	| ---     	| /likes         	|
+| DELETE LIKE        	| ---     	| /likes/:likeId 	|
+
 ## Requirements description
 
 ### Nivel hasta 5 puntos
@@ -58,7 +74,7 @@ El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4
 
   - La API que gestione el recurso también debe ser accesible en una dirección bien versionada. → La ruta de la API está bien versionada: se especifica tras el hostname (y puerto en caso de ser en local), el texto _api/v1_, indicando que es la primera versión de la API. <br> Esta versión es seguida del resto del endpoint que dependerá de la operación que queramos hacer sobre un recurso concreto; i.e. si queremos hacer una llamada que realice una operación sobre users, llamaremos a _api/v1/users_ seguido del endpoint necesario para realizar la acción.
 
-  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. → Nuevamente, referencia a <a href="https://users-fastmusik-marmolpen3.cloud.okteto.net/docs/#/">Swagger</a>.
+  - Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas. → Nuevamente, referencia a <a href="https://users-fastmusik-marmolpen3.cloud.okteto.net/api-docs/#/">Swagger</a>.
 
   - Debe tener persistencia utilizando MongoDB u otra base de datos no SQL. → Se utilizó MongoDB para la persistencia de datos.
 
