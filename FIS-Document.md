@@ -34,7 +34,11 @@ Como aspectos relevantes de la aplicación en general se tiene el despliegue en 
 
 ## Customer agreement
 
+El CA se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
+
 ## Capacity analysis
+
+El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/documentacion)
 
 ## REST description
 
