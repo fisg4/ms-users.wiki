@@ -34,11 +34,11 @@ Como aspectos relevantes de la aplicación en general se tiene el despliegue en 
 
 ## Customer agreement
 
-El CA se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/fis-docs)
+El CA se puede encontrar directamente en la [aplicación desplegada](https://fastmusik-fastmusik-marmolpen3.cloud.okteto.net/customer-agreement)
 
 ## Capacity analysis
 
-El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4/ms-users/tree/master/fis-docs)
+El análisis de la capacidad se puede encontrar [aquí](https://github.com/fisg4/client/wiki/An%C3%A1lisis-de-la-capacidad)
 
 ## REST description
 
